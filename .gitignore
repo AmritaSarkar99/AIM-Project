@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Streamlit secrets (never commit API keys)
+.streamlit/secrets.toml
+
+# Local data and exports
+*.csv
+*.xlsx
+*.log
